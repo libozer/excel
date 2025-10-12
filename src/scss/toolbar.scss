@@ -1,2 +1,23 @@
 @import "mixins.scss";
 @import "variable.scss";
+
+.excel__toolbar {
+  position: absolute;
+  height: $toolbar-height;
+  left: 0;
+  top: $header-height;
+  right: 0;
+  border-top: 1px solid $border-color;
+  border-bottom: 1px solid $border-color;
+  padding: 7px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+
+  & .button {
+    @include button(green);
+    display: flex;
+    justify-content: space-between;
+  }
+}
