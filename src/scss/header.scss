@@ -1,0 +1,35 @@
+@import "mixins.scss";
+@import "variable.scss";
+
+.excel__header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: $header-height;
+  padding: 8px 20px 0;
+  display: flex;
+  justify-content: space-between;
+  & .input {
+    margin: 0;
+    padding: 8px, 4px;
+    color: black;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    height: 20px;
+    font-size: 18px;
+    outline: none;
+
+    &:hover {
+      border: 1px solid $border-color;
+    }
+    &:focus {
+      border: 2px solid #1a73e8;
+    }
+  }
+
+  & .button {
+    margin-right: 15px;
+    @include button(red);
+  }
+}
