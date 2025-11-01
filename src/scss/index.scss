@@ -9,7 +9,10 @@
 @import "./dashboard";
 
 body {
+  position: relative;
   font-family: "Roboto";
   font-size: 12px;
+  top: 0;
+  left: 0;
   color: #888;
 }

@@ -2,10 +2,10 @@
 @import "variable.scss";
 
 .excel__table {
-  position: relative;
+  position: absolute;
   right: 0;
   left: 0;
-  top: $header-height + $formula-height + $toolbar-height;
+  top: $header-height + $formula-height + $toolbar-height + 16px;
   overflow-x: auto;
   .row {
     display: flex;
@@ -35,6 +35,8 @@
     background-color: #f8f9fa;
     border: 1px solid $border-color;
     border-left: none;
+    box-sizing: border-box;
+
     border-top: none;
   }
 
@@ -44,9 +46,12 @@
     border: 1px solid $border-color;
     border-left: none;
     border-top: none;
-    padding: 5px;
     color: black;
     outline: none;
+    padding-left: 2px;
+    padding-top: 4px;
+
+    box-sizing: border-box;
     &.selected {
       &:focus {
         border: 2px solid #1a73e8;

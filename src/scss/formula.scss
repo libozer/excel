@@ -5,7 +5,7 @@
   position: absolute;
   right: 0;
   left: 0;
-  top: $toolbar-height + $header-height;
+  top: $toolbar-height + $header-height + 15px;
   height: $formula-height;
   display: flex;
   align-items: center;
@@ -19,6 +19,7 @@
   }
   .input {
     padding: 4px;
+    padding-top: 10px;
     font-size: 12px;
     height: 100%;
     width: 100%;
